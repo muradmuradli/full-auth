@@ -1,9 +1,3 @@
-Got it — I’ll adjust the README so it reflects your **actual architecture (repositories + services, no domain entities)** and keep it honest but still professional.
-
-Here’s the corrected **extensive README**:
-
----
-
 # 🔐 Custom Authentication System (NestJS)
 
 A secure, modular, and extensible authentication system built with **NestJS**, using a **repository-based architecture** and a clean service-oriented design.
